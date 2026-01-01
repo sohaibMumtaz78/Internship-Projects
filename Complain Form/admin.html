@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Admin Panel</h1>
+</header>
+
+<!-- Admin Login -->
+<div class="card" id="loginBox">
+    <h2>Admin Login</h2>
+    <input type="password" id="adminPassword" placeholder="Enter Admin Password">
+    <button id="loginBtn">Login</button>
+</div>
+
+<!-- Admin Dashboard -->
+<div class="card admin-panel" id="adminPanel" style="display:none;">
+    <h2>All Complaints</h2>
+    <ul id="adminComplaintList"></ul>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Online Complaint Management System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Complaint Management System</h1>
+
+      <nav>
+        <button onclick="goToAdmin()">Admin Login</button>
+        <button onclick="logout()">Logout</button>
+      </nav>
+    </header>
+
+    <div class="container">
+      <!-- Complaint Form -->
+      <div class="card">
+        <h2 id="welcomeUser"></h2>
+        <input type="text" id="name" placeholder="Your Name" />
+        <input type="text" id="complaint" placeholder="Enter Complaint" />
+        <button onclick="addComplaint()">Submit</button>
+      </div>
+
+      <!-- Complaint List -->
+      <div class="card">
+        <h2>Complaint Status</h2>
+        <ul id="complaintList"></ul>
+      </div>
+    </div>
+
+</body>
+<script src="script.js"></script>
+</html>
